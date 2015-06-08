@@ -1,4 +1,7 @@
 # Road Map
 
 **v0.1** Current
-TODO
+
+**v0.2** Sustainable link over efficient connection restore algorithm (read a tail of message queue).
+
+# TODO
