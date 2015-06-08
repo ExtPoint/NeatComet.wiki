@@ -10,4 +10,6 @@
 
 **v0.5** Access control extension points
 
+**v0.6** Component of Comet-Service for direct load from SQL databases
+
 # TODO
