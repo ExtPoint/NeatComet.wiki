@@ -2,8 +2,12 @@
 
 **v0.1** Current (need to test it in a wild)
 
-**v0.2** Sustainable link over efficient connection restore algorithm (read a tail of message queue).
+**v0.2** Sustainable link by efficient connection restore (read a tail of message queue after the moment connection was lost)
 
 **v0.3** Clean internal APIs
+
+**v0.4** Action routing (both direction)
+
+**v0.5** Access control extension points
 
 # TODO
