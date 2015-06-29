@@ -1,6 +1,6 @@
 # Road Map
 
-**v0.1** Current (need to test it in a wild)
+**v0.1** Current (published and tested)
 
 **v0.1.1** Debug proper operating with OpenedProfile (both service and client sides)
 
@@ -15,3 +15,8 @@
 **v0.6** Component of Comet-Service for direct load from SQL databases
 
 # TODO
+
+* Unify comet channel interface
+* Write ReadMe's install section
+* Replace Joints.defineClass with generic prototype-based classes
+* Define base JS class with "constructor: function(options) { if (options) { _.extend(this, options); this.init(); } }"
