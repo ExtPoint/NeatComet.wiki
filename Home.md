@@ -1,3 +1,7 @@
+# External resources
+
+Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/view?usp=sharing
+
 # Road Map
 
 **v0.1** Current (published and tested)
