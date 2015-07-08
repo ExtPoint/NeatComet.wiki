@@ -18,10 +18,18 @@
 
 **v0.6** Component of Comet-Router for direct load from SQL databases
 
-# TODO
+# TODO important
+
+* **Subscribe on channel before data load, update subscription during load of master keys**
+* **Need an ability to list several sources in match rule, as match: { x: {'param', 'a.xId', 'b.xId'} }, and also merge matchConst with those arrays**
+
+# TODO quite suggested
+
+* Write ReadMe's install section
+* Add support for dynamic attributes in server-side model adapters
+
+# TODO prettify
 
 * Unify comet channel interface
-* Subscribe on channel before data load, update subscription during load of master keys
-* Write ReadMe's install section
 * Replace Joints.defineClass with generic prototype-based classes
 * Define base JS class with "constructor: function(options) { if (options) { _.extend(this, options); this.init(); } }"
