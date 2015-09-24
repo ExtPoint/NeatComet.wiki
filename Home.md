@@ -6,11 +6,11 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 **v0.1** Current (published and tested)
 
-**v0.1.1** Debug in another production project (clinic automation)
+**v0.1.1** Done in develop branch. Debug in another production project (clinic automation)
 
-**v0.1.2** Need unit-tests
+**v0.1.2** Partially in develop branch. Need unit-tests
 
-**v0.1.x** Debug proper operating with OpenedProfile (both router and client sides)
+**v0.1.x** Done, yet not published, in develop branch. Debug proper operating with OpenedProfile (both router and client sides)
 
 **v0.2** Sustainable link by efficient connection restore (read a tail of message queue after the moment connection was lost)
 
