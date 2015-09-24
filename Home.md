@@ -6,26 +6,28 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 **v0.1** Current (published and tested)
 
-**v0.1.1** Done in develop branch. Debug in another production project (clinic automation)
+**v0.1.1** _Done._ Debug in another production project (clinic automation)
 
-**v0.1.2** Partially in develop branch. Need unit-tests
+**v0.1.2** _Partially in develop branch._ Need unit-tests
 
-**v0.1.x** Done, yet not published, in develop branch. Debug proper operating with OpenedProfile (both router and client sides)
+**v0.2** _Done._ Debug proper operating with OpenedProfile (both router and client sides)
 
-**v0.2** Sustainable link by efficient connection restore (read a tail of message queue after the moment connection was lost)
+**v0.2.1** Clean internal APIs
 
-**v0.3** Clean internal APIs
+**v0.3** Need extremely simple boilerplate to use NeatComet first time.
 
-**v0.4** Action routing (both direction)
+**v0.4** Access control extension points
 
-**v0.5** Access control extension points
+**v0.5** Sustainable link by efficient connection restore (read a tail of message queue after the moment connection was lost)
 
-**v0.6** Component of Comet-Router for direct load from SQL databases
+**v0.6** Action routing (both direction)
+
+**v0.7** Component of Comet-Router for direct load from SQL databases
 
 # TODO important
 
-* **Subscribe on channel before data load, update subscription during load of master keys**
-* **Need an ability to list several sources in match rule, as match: { x: {'param', 'a.xId', 'b.xId'} }, and also merge matchConst with those arrays**
+* _Complete?_ **Subscribe on channel before data load, update subscription during load of master keys**
+* _Complete?_ **Need an ability to list several sources in match rule, as match: { x: {'param', 'a.xId', 'b.xId'} }, and also merge matchConst with those arrays**
 
 # TODO quite suggested
 
