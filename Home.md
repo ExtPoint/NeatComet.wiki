@@ -20,6 +20,8 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 **v0.5** Sustainable link by efficient connection restore (read a tail of message queue after the moment connection was lost)
 
+**v0.6** Split packages for nodejs, PHP, client minified, browserify and adapters
+
 **v1.0** Action routing (both direction)
 
 **v1.1** Component of Comet-Router for direct load from SQL databases
