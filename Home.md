@@ -12,7 +12,7 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 **v0.2** _Done._ Debug proper operating with OpenedProfile (both router and client sides)
 
-**v0.2.1** Clean internal APIs
+**v0.2.1** _Done._ Clean internal APIs
 
 **v0.3** Need extremely simple boilerplate to use NeatComet first time.
 
@@ -37,5 +37,5 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 # TODO prettify
 
 * Unify comet channel interface
-* Replace Joints.defineClass with generic prototype-based classes
-* Define base JS class with "constructor: function(options) { if (options) { _.extend(this, options); this.init(); } }"
+* _Done._ Replace Joints.defineClass with generic prototype-based classes
+* _Done._ Define base JS class with "constructor: function(options) { if (options) { _.extend(this, options); this.init(); } }"
