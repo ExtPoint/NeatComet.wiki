@@ -4,7 +4,7 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 # Road Map
 
-**v0.1** Current (published and tested)
+**v0.1** First publication of NeatComet (tested and working)
 
 **v0.1.1** _Done._ Debug in another production project (clinic automation)
 
