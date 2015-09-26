@@ -30,6 +30,7 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 * _Complete?_ **Subscribe on channel before data load, update subscription during load of master keys**
 * _Complete?_ **Need an ability to list several sources in match rule, as match: { x: {'param', 'a.xId', 'b.xId'} }, and also merge matchConst with those arrays**
+* Need an ability to close opened profiles
 
 # TODO quite suggested
 
