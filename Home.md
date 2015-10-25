@@ -14,6 +14,8 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 **v0.2.1** _Done._ Clean internal APIs
 
+**v0.2.2** _Done._ Allow to filter model's attributes in binding.
+
 **v0.3** Need extremely simple boilerplate to use NeatComet first time.
 
 **v0.4** Access control extension points
