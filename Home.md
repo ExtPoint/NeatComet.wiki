@@ -18,13 +18,13 @@ Diagrams are here: https://drive.google.com/file/d/0B4bQydeUYy1_YmVYVXdBWWo0OWM/
 
 **v0.2.3** _Done._ Debug longer relations.
 
+**v0.2.5** _Done._ Implement pagination support
+
 **v0.3** Need extremely simple boilerplate to use NeatComet first time.
 
 **v0.4** Access control extension points
 
 **v0.5** Sustainable link by efficient connection restore (read a tail of message queue after the moment connection was lost)
-
-**v0.7** Design pagination support
 
 **v1.0** Split packages for nodejs, PHP, client minified, browserify and adapters
 
